@@ -2,10 +2,23 @@
 title: Others
 ---
 
+## Education Experience
+
+- March 2026, Ph.D. (Information Science and Technology) in [Department of Information and Communication Engineering](https://www.i.u-tokyo.ac.jp/edu/course/ice/index_e.shtml), [Graduate School of Information Science and Technology](https://www.i.u-tokyo.ac.jp/index_e.shtml), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html)
+- March 2023, M.S. (Information Science and Technology) in [Department of Information and Communication Engineering](https://www.i.u-tokyo.ac.jp/edu/course/ice/index_e.shtml), [Graduate School of Information Science and Technology](https://www.i.u-tokyo.ac.jp/index_e.shtml), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html)
+- March 2021, B.S. (Engineering) in [Department of Information and Communication Engineering](https://www.ee.t.u-tokyo.ac.jp/), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html)
+<!-- - March 2017, Graduated from [Kamakura Gakuen High School](https://www.kamagaku.ac.jp/), Kanagawa, Japan -->
+
 ## International Conference
 
+<ins>Soichiro Kumano</ins>  
+**Adversarially Trained Linear Transformers Are Optimal Robust In-Context Learners for Gaussian Mixtures**  
+International Conference on Learning Representations (ICLR), 2027  
+[h5-index/2024 = 362]
+<!-- Apr. 26-30 -->
+
 Koshiro Toishi, Keisuke Maeda, <ins>Soichiro Kumano</ins>, Ren Togo, Toshihiko Yamasaki, Takahiro Ogawa, and Miki Haseyama  
-**Analysis of Model Merging for Integrating Adversarial Robustness Across Diverse Datasets in CLIP Models**
+**Analysis of Model Merging for Integrating Adversarial Robustness Across Diverse Datasets in CLIP Models**  
 IEEE International Conference on Consumer Electronics - Taiwan (ICCE-TW), 2026 (Best Presentation Award)
 <!-- Jul. 1-3 -->
 
@@ -204,6 +217,16 @@ Visual Computing (VC), 2024
 第27回画像の認識・理解シンポジウム (MIRU), 2024
 <!-- Aug. 6-9 -->
 
+<!-- 
+## Work Experience
+
+- 東芝ビジネスエキスパート株式会社 研修業務 TA
+- (Part-time) 2021/11 - 2022/2 [Preferred Networks, Inc.](https://www.preferred.jp/en/)
+- (Intern) 2021/8 - 9 [Preferred Networks, Inc.](https://www.preferred.jp/en/)
+- (Part-time) 2020/7 - 2021/7 [MinD in a Device, Inc.](https://mindinadevice.com/en/)
+- (Part-time) 2018/11 - 2020/7 [Retail AI, Inc.](https://www.retail-ai.jp/en/)
+-->
+
 <!--
 ## OSS Contributions
 
@@ -217,18 +240,3 @@ Visual Computing (VC), 2024
 - [PyTorch Lightning](https://github.com/Lightning-AI/lightning)
     - e193b16ae5382db9af7c57ed923a066438ab0f4b
 -->
-
-## Education Experience
-
-- March 2026, Ph.D. (Information Science and Technology) in [Department of Information and Communication Engineering](https://www.i.u-tokyo.ac.jp/edu/course/ice/index_e.shtml), [Graduate School of Information Science and Technology](https://www.i.u-tokyo.ac.jp/index_e.shtml), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html)
-- March 2023, M.S. (Information Science and Technology) in [Department of Information and Communication Engineering](https://www.i.u-tokyo.ac.jp/edu/course/ice/index_e.shtml), [Graduate School of Information Science and Technology](https://www.i.u-tokyo.ac.jp/index_e.shtml), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html)
-- March 2021, B.S. (Engineering) in [Department of Information and Communication Engineering](https://www.ee.t.u-tokyo.ac.jp/), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html)
-<!-- - March 2017, Graduated from [Kamakura Gakuen High School](https://www.kamagaku.ac.jp/), Kanagawa, Japan -->
-
-## Work Experience
-
-<!-- - 東芝ビジネスエキスパート株式会社 研修業務 TA -->
-- (Part-time) 2021/11 - 2022/2 [Preferred Networks, Inc.](https://www.preferred.jp/en/)
-- (Intern) 2021/8 - 9 [Preferred Networks, Inc.](https://www.preferred.jp/en/)
-- (Part-time) 2020/7 - 2021/7 [MinD in a Device, Inc.](https://mindinadevice.com/en/)
-- (Part-time) 2018/11 - 2020/7 [Retail AI, Inc.](https://www.retail-ai.jp/en/)

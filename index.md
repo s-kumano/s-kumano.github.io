@@ -39,7 +39,7 @@ NeurIPS, 2023 (Spotlight)
 - **[2023年度 MIRUインタラクティブ発表賞](https://cvim.ipsj.or.jp/MIRU2023/award/)** (Best Poster Award at the Meeting on Image Recognition and Understanding (MIRU), 2023)
 - **[2022年度 IE賞](https://www.ieice.org/iss/ie/jpn/awards.html)** (Best Paper Award at the Conference on Image Engineering (IE), 2022)
 - **2022年度 東京大学大学院 情報理工学系研究科 電子情報学専攻長賞** (Department Chair's Award from the Department of Information and Communication Engineering, Graduate School of Information Science and Technology, The University of Tokyo, 2022)
-- **2020年度 東京大学 工学部 電子情報工学科・電気電子工学科 学科長特別賞** (Department Chair Special Award from the Department of Information and Communication Engineering and Department of Electrical and Electronic Engineering, The University of Tokyo, 2020)
+- **2020年度 東京大学 工学部 電子情報工学科・電気電子工学科 学科長特別賞** (Department Chair's Special Award from the Department of Information and Communication Engineering and Department of Electrical and Electronic Engineering, The University of Tokyo, 2020)
 - **2020年度 東京大学 工学部 電子情報工学科・電気電子工学科 優秀卒業論文賞** (Best Undergraduate Thesis Award from the Department of Information and Communication Engineering and Department of Electrical and Electronic Engineering, The University of Tokyo, 2020)
 
 ## Competitive Research Funds

@@ -225,9 +225,7 @@ Visual Computing (VC), 2024
 - (Intern) 2021/8 - 9 [Preferred Networks, Inc.](https://www.preferred.jp/en/)
 - (Part-time) 2020/7 - 2021/7 [MinD in a Device, Inc.](https://mindinadevice.com/en/)
 - (Part-time) 2018/11 - 2020/7 [Retail AI, Inc.](https://www.retail-ai.jp/en/)
--->
 
-<!--
 ## OSS Contributions
 
 - [Accelerate](https://github.com/huggingface/accelerate)

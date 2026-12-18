@@ -2,7 +2,7 @@
 title: Others
 ---
 
-## Education Experience
+## Education
 
 - March 2026, Ph.D. (Information Science and Technology) in [Department of Information and Communication Engineering](https://www.i.u-tokyo.ac.jp/edu/course/ice/index_e.shtml), [Graduate School of Information Science and Technology](https://www.i.u-tokyo.ac.jp/index_e.shtml), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html)
 - March 2023, M.S. (Information Science and Technology) in [Department of Information and Communication Engineering](https://www.i.u-tokyo.ac.jp/edu/course/ice/index_e.shtml), [Graduate School of Information Science and Technology](https://www.i.u-tokyo.ac.jp/index_e.shtml), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html)
@@ -54,7 +54,7 @@ Conference on Neural Information Processing Systems (NeurIPS) Workshop on Mathem
 <ins>Soichiro Kumano</ins>, Hiroshi Kera, and Toshihiko Yamasaki  
 **Adversarial Training from Mean Field Perspective**  
 Conference on Neural Information Processing Systems (NeurIPS), vol. 36, pp. 75097-75150, 2023 (Spotlight)  
-[h5-index/2022 = 309] [3.0% of all submitted papers or 11% of all accepted papers]
+[h5-index/2022 = 309] [3.0% of submissions and 11% of accepted papers]
 <!-- Dec. 10-16 -->
 
 Koyu Mizutani, Haruki Mitarai, Kakeru Miyazaki, Ryugo Shimamura, <ins>Soichiro Kumano</ins>, and Toshihiko Yamasaki  
@@ -89,7 +89,7 @@ Pattern Recognition Letters, vol. 172, pp. 259-265, 2023
 第29回情報論的学習理論ワークショップ (IBIS), 2026
 <!-- Oct. 26-29 -->
 
-Koshiro Toishi, Keisuke Maeda, <ins>Soichiro Kumano</ins>, Ren Togo, Yoshihiko Yamasaki, Takahiro Ogawa, Miki Haseyama  
+Koshiro Toishi, Keisuke Maeda, <ins>Soichiro Kumano</ins>, Ren Togo, Toshihiko Yamasaki, Takahiro Ogawa, Miki Haseyama  
 **Analyzing and Mitigating Early-Layer Interference in Model Merging for Adversarial Robustness Across Diverse Datasets**  
 第29回画像の認識・理解シンポジウム (MIRU), 2026
 <!-- Aug. 3 - Aug. 6 -->

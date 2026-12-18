@@ -7,29 +7,25 @@ Soichiro KUMANO（熊野 創一郎）
 [Mail](mailto:kumano0204@gmail.com) / [Google Scholar](https://scholar.google.com/citations?user=2G-XnwMAAAAJ) / [GitHub](https://github.com/s-kumano) / [arXiv](https://arxiv.org/search/cs?query=Soichiro+Kumano&searchtype=author)
 
 ## Selected Publications
+<ins>Soichiro Kumano</ins>  
+**Adversarially Trained Linear Transformers Are Optimal Robust In-Context Learners for Gaussian Mixtures**  
+ICLR, 2027  
+
 <ins>Soichiro Kumano</ins>, Hiroshi Kera, and Toshihiko Yamasaki  
 **Adversarially Pretrained Transformers May Be Universally Robust In-Context Learners**  
-International Conference on Learning Representations (ICLR), 2026  
-[h5-index/2024 = 362]
-<!-- Apr. 23-27 -->
+ICLR, 2026  
 
 <ins>Soichiro Kumano</ins>, Hiroshi Kera, and Toshihiko Yamasaki  
 **Wide Two-Layer Networks Can Learn from Adversarial Perturbations**  
-Conference on Neural Information Processing Systems (NeurIPS), vol. 37, pp. 59755-59807, 2024  
-[h5-index/2023 = 337]
-<!-- Dec. 9-15 -->
+NeurIPS, 2024  
 
 <ins>Soichiro Kumano</ins>, Hiroshi Kera, and Toshihiko Yamasaki  
 **Theoretical Understanding of Learning from Adversarial Perturbations**  
-International Conference on Learning Representations (ICLR), 2024  
-[h5-index/2023 = 304]
-<!-- May 7-11 -->
+ICLR, 2024  
 
 <ins>Soichiro Kumano</ins>, Hiroshi Kera, and Toshihiko Yamasaki  
 **Adversarial Training from Mean Field Perspective**  
-Conference on Neural Information Processing Systems (NeurIPS), vol. 36, pp. 75097-75150, 2023 (Spotlight)  
-[h5-index/2022 = 309] [3.0% of all submitted papers or 11% of all accepted papers]
-<!-- Dec. 10-16 -->
+NeurIPS, 2023 (Spotlight)  
 
 ## Awards
 - **2025年度 東京大学大学院 情報理工学系研究科 電子情報学専攻長賞** (Dean's Award from the Department of Information and Communication Engineering, Graduate School of Information Science and Technology, The University of Tokyo, 2025)
@@ -60,5 +56,4 @@ Conference on Neural Information Processing Systems (NeurIPS), vol. 36, pp. 7509
 <!-- - [CGと現実の乖離を解釈可能な形で埋める敵対的な方法](https://tech.preferred.jp/ja/blog/adversarial-method-filling-sim-real-gap/) (An Adversarial Method to Bridge the Gap Between CG and Reality Semantically) -->
 
 ## Others
-<!-- - [Review](./review.md) -->
 - [Others](./others.md)
